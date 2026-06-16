@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "lusha": {
+      "type": "http",
+      "url": "https://mcp.lusha.com/mcp/codex",
+      "headers": {
+        "X-Lusha-Plugin": "codex",
+        "X-Lusha-Plugin-Version": "0.1.1"
+      },
+      "note": "Official Lusha MCP server. Uses OAuth on first connection. Provides B2B contact and company search, enrichment (verified emails, direct dials, mobile numbers), buying signals, and lookalike discovery."
+    }
+  }
+}

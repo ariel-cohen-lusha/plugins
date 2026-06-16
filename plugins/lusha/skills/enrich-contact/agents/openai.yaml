@@ -1,0 +1,4 @@
+interface:
+  display_name: "Enrich Contact"
+  short_description: "Get verified phone, email, and company context for a person"
+  default_prompt: "Look up this person in Lusha and get their verified mobile, direct dial, and work email."

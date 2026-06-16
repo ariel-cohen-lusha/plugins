@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lookalike Prospect"
+  short_description: "Find lookalikes from reference accounts and enrich with phones"
+  default_prompt: "Find companies that look like these references in Lusha and enrich them with verified phone numbers."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prospect"
+  short_description: "Build a phone-enriched lead list from an ICP description"
+  default_prompt: "Build a Lusha prospect list for this ICP and reveal verified phone numbers and emails."

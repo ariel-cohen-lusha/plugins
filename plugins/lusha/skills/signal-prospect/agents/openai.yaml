@@ -1,0 +1,4 @@
+interface:
+  display_name: "Signal Prospect"
+  short_description: "Find decision makers at companies showing a buying signal"
+  default_prompt: "Find companies with this buying signal in Lusha and surface the right decision makers with phone numbers."
